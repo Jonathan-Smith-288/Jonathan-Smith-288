@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hello, I'm Jonathan-Smith-288 🌿
 
-<!--
-**Jonathan-Smith-288/Jonathan-Smith-288** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer. Learning by breaking.
 
-Here are some ideas to get you started:
+> Hey 🎸 Graphics programmer • Swift & iOS • learning Ukrainian & Estonian • woodworking 📚
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently
+
+- 📚 Learning C++ and PHP
+- 🧪 Exploring CSS
+- 🔨 Building a small CLI tool
+
+### Beyond code
+
+- Enjoys traveling
+- Collecting hobbies faster than time
+
+### About me
+
+- 🎯 Interested in clean code and debugging
+- 🌱 Learning Russian and Arabic
+- 🔭 Currently building a parser for an obscure format
+- 📍 Based in Zagreb
+
+### Daily drivers
+
+- `TypeScript & React`
+- `Swift`
+- `Haskell`
+- `SQL & PostgreSQL`
+- `TypeScript & Node.js`
+- `C#`
+
+### Languages
+
+- Native Slovak, learning Hindi
